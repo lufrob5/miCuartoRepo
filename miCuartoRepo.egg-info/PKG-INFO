@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: miCuartoRepo
+Version: 0.1
+Summary: Un paquete de ejemplo para mi cuarto repositorio
+Home-page: https://github.com/lufrob5/miCuartoRepo
+Author: Lufro
+Author-email: lufrob5@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
